@@ -1,0 +1,93 @@
+INHUMACHINE
+Copyright (c) 2026 Sebastian Banasiak. All rights reserved.
+
+
+PROPRIETARY NOTICE
+
+1. Scope
+
+This notice covers the game INHUMACHINE and this project, including its
+original source code, build scripts, game design, rules and mechanics as
+expressed in the project, story and texts, characters (including the
+Technician, VOLT and MADAME STATIC), names, original graphics drawn in code,
+icons generated from those graphics, user interface, sounds synthesized by
+the project code, documentation and any other original material created for
+the project (together, the "Work").
+
+Unless stated otherwise in section 4, all rights in the Work are reserved by
+Sebastian Banasiak (the "Owner").
+
+
+2. No license is granted
+
+The Work is not open source. No license or other right in the Work is
+granted to you, whether expressly, by implication or otherwise, except as
+stated in section 3.
+
+In particular, without the Owner's prior written permission you may not:
+
+  a) copy, reproduce, mirror or archive the Work or any substantial part of
+     it, except as technically necessary to play it as described in
+     section 3;
+  b) modify, adapt, translate, decompile or create derivative works based
+     on the Work or any substantial part of it;
+  c) publish, distribute, sublicense, sell, rent, lend or otherwise make the
+     Work or any substantial part of it available to third parties;
+  d) use the Work or any part of it for commercial purposes;
+  e) use the names, characters, story or other distinctive elements of the
+     Work in other products, services or publications.
+
+
+3. Permitted use
+
+You may play the version of the game published by the Owner, in a web
+browser, for your own personal and non-commercial use.
+
+The game runs in your browser, so its program files are downloaded to your
+device and can be viewed with browser tools. This technical possibility does
+not grant any of the rights listed in section 2.
+
+Playing the game includes the temporary copies of the game files and the
+saved game data that your browser, its cache and the game's service worker
+store on your device so that the game can run, work offline and keep your
+progress.
+
+A person who receives access to the private source repository from the
+Owner may use the Work only to the extent needed for the work agreed with
+the Owner, and only for the duration of that access.
+
+
+4. Third-party materials
+
+This notice does not apply to software, libraries, tools, fonts, graphics,
+music, sound effects or other materials owned by third parties that are
+included in, used with or used to build the project. Such materials remain
+the property of their respective owners and are governed by their own
+licenses and terms. They are listed in the credit registers
+AUDIO_CREDITS.md and ASSET_CREDITS.md, which are kept with the project's
+source files.
+
+Nothing in this notice claims ownership of, or grants any rights in,
+third-party materials. Development tools such as the esbuild bundler (MIT
+License) and Node.js are not part of the Work.
+
+
+5. No warranty
+
+THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT, TO THE EXTENT
+PERMITTED BY APPLICABLE LAW. TO THE EXTENT PERMITTED BY APPLICABLE LAW, THE
+OWNER SHALL NOT BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING
+FROM OR IN CONNECTION WITH THE WORK OR ITS USE.
+
+
+6. Permissions
+
+Requests for permission to use the Work or any part of it should be sent to
+the Owner. Contact details are given in README.md.
+
+A short Polish summary of this notice is given in README.md, and a longer
+explanation, together with points that should be reviewed by a lawyer, is
+kept with the project's source files (LICENSE-PL.md). In case of doubt, the
+English text of this notice applies.
