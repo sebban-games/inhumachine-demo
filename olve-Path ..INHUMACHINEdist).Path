@@ -1,0 +1,15 @@
+warning: in the working copy of 'css/animations.css', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'css/game.css', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'css/main.css', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'css/menu.css', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'js/main.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'service-worker.js', LF will be replaced by CRLF the next time Git touches it
+ LICENSE            | 2 [32m+[m[31m-[m
+ css/animations.css | 2 [32m+[m[31m-[m
+ css/game.css       | 4 [32m++[m[31m--[m
+ css/main.css       | 2 [32m+[m[31m-[m
+ css/menu.css       | 4 [32m++[m[31m--[m
+ index.html         | 1 [32m+[m
+ js/main.js         | 5 [32m+++[m[31m--[m
+ service-worker.js  | 4 [32m++[m[31m--[m
+ 8 files changed, 13 insertions(+), 11 deletions(-)
