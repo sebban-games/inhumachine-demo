@@ -1,4 +1,6 @@
-# INHUMACHINE, instrukcja gry
+# INHUMACHINE DEMO, instrukcja gry
+
+To wersja demonstracyjna. Zawiera prolog oraz dwa pierwsze rozdziały kampanii, a po pokonaniu drugiego bossa pokazuje ekran KONIEC DEMO. Postęp z dema jest zapisywany w takim samym formacie jak w pełnej grze.
 
 Zręcznościowa gra typu boss rush. Każda walka to pojedynek z jednym bossem, który ma trzy formy, zapowiada swoje ataki i reaguje na to, jak grasz. Wcielasz się w technika nocnej zmiany, któremu awaria rdzenia OVERDRIVE zostawiła mechaniczną rękę i napęd w nodze. Maszyny w mieście zyskały świadomość, a ktoś musi je wyłączyć. Gra działa w przeglądarce na komputerze i na telefonie.
 
@@ -25,6 +27,7 @@ Przed pierwszą walką warto zajrzeć do **JAK GRAĆ**. Są tam sterowanie, opis
 | Tarcza | F |
 | Ultimate | E |
 | Zmiana broni | Q |
+| Użyj (dźwignie, zawory, ładowarki, panele i urządzenia w świecie) | G |
 | Pauza | Esc albo P |
 
 Klawisze zmienisz w **USTAWIENIA**, w zakładce Sterowanie. Na ekranie dotykowym pojawiają się przyciski. W tej samej zakładce ustawisz, kiedy je pokazywać, jak są duże i jak bardzo widoczne.
@@ -40,13 +43,12 @@ Klawisze zmienisz w **USTAWIENIA**, w zakładce Sterowanie. Na ekranie dotykowym
 
 ## Kampania
 
-Gra ma osiem rozdziałów, w każdym jest główny boss. Dziś grywalne są dwa. Rozdział otwiera się po pokonaniu głównego bossa poprzedniego, a do tego czasu widać tylko szarą sylwetkę. Po każdej walce wracasz do bazy, gdzie możesz wydać kryształy na ulepszenia broni i wybrać kolejny cel. Pokonanie bossa jest zapisane na stałe, więc nie musisz przechodzić gry od początku, żeby jeszcze raz z nim powalczyć.
+W wersji DEMO są dwa rozdziały, w każdym jest główny boss. Drugi rozdział otwiera się po pokonaniu głównego bossa pierwszego, a do tego czasu widać tylko szarą sylwetkę. Po pokonaniu bossa drugiego rozdziału kończy się demo. Po każdej walce wracasz do bazy, gdzie możesz wydać kryształy na ulepszenia broni i wybrać kolejny cel. Pokonanie bossa jest zapisane na stałe, więc nie musisz przechodzić gry od początku, żeby jeszcze raz z nim powalczyć.
 
 ## Bossowie
 
-* **VOLT, The Neon Predator.** Cybernetyczny drapieżnik. Trudność łatwa.
-* **MADAME STATIC, Queen of Frequencies.** Żywy zestaw głośników z charakterem divy. Trudność średnia. Odblokowuje się po ukończeniu rozdziału 1, czyli po pokonaniu VOLTA.
-* **Sześć kolejnych rozdziałów.** Na mapie kampanii mają oznaczenie Wkrótce. Pojawią się w następnych wersjach gry i będą odblokowywać się po kolei.
+* **SPARCAT, The Neon Predator.** Cybernetyczny drapieżnik. Trudność łatwa.
+* **LADY LOUD, Queen of Frequencies.** Żywy zestaw głośników z charakterem divy. Trudność średnia. Odblokowuje się po ukończeniu rozdziału 1, czyli po pokonaniu SPARCATA.
 
 ## Bronie i ulepszenia
 
@@ -55,19 +57,20 @@ W walce zmieniasz broń klawiszem Q.
 * **AUTO TRACKER.** Pociski same skręcają w stronę bossa. Najsłabsza broń, wygodna na telefonie.
 * **ARC SHOT.** Ciężkie pociski lecące po łuku. Dobre na bossa nad platformą albo pod nią.
 * **PLASMA SPREAD.** Pięć pocisków naraz i krótki zasięg. Najmocniejsza z bliska.
-* **VOID BEAM.** Rzadki i bardzo mocny promień. Trzeba trzymać bossa na linii strzału.
+* **VOID BEAM.** Rzadki i bardzo mocny promień. W wersji DEMO jest widoczny w sklepie, ale zablokowany (Dostępne w pełnej wersji).
 
-Za wygrane walki dostajesz kryształy, a za nie ulepszasz bronie w bazie, w **ULEPSZENIA BRONI**. Każdą broń możesz ulepszyć trzy razy, a każde ulepszenie dodaje 20% obrażeń. Kolejne kosztują 20, 40 i 60 kryształów.
+W grze są dwie osobne waluty. **Kryształy** dają sekrety ukryte w poziomach, pokonany miniboss i główni bossowie obu rozdziałów. Kupujesz za nie wyłącznie **wygląd** (zakładki WYGLĄD i DODATKI w **WYPOSAŻENIU**, z menu głównego albo z bazy): kombinezony, kolory włosów, fryzury, barwy efektów i pocisków oraz motywy interfejsu. Wygląd nie zmienia rozgrywki. **Ogniwa** dają głównie bossowie, ale też wyzwania (ocena A lub lepsza, wygranie na HARD) oraz wybrane sekrety, miniboss i zdobycie broni. Kupujesz za nie wyłącznie **rozwój** (zakładka ROZWÓJ): obrażenia broni, tarczę, energię i unik, w czterech gałęziach. Część wyborów wyklucza się nawzajem, więc nie da się rozwinąć wszystkiego. Każda nagroda, w kryształach i w ogniwach, wypłaca się raz, a powtórka walki płaci tylko za lepszą ocenę albo wyższy poziom trudności, więc nie da się ich wyfarmić. Oba salda widać na ekranie WYPOSAŻENIE. W wersji DEMO ROZWÓJ pokazuje tylko pierwsze opcje, a część wyglądu jest zablokowana napisem „Dostępne w pełnej wersji” albo „Po ukończeniu rozdziału…”.
 
 ## Poziomy trudności i oceny
 
-* **EASY.** Wolniejsze pociski, dłuższe okna na unik i 7 punktów życia.
-* **NORMAL.** Zalecany poziom trudności, 5 punktów życia.
-* **HARD.** Szybsze sekwencje, mniej czasu na reakcję, dodatkowe warianty ataków i 4 punkty życia.
+* **EASY.** Najsłabszy boss (70% zdrowia), najwolniejsze pociski, długie okna na unik i 7 punktów życia.
+* **NORMAL.** Zalecany poziom trudności. Boss ma 85% zdrowia, pociski są wolniejsze niż na HARD, a punktów życia jest 6.
+* **HARD.** Pełne zdrowie bossów, normalne tempo ataków i 5 punktów życia.
+* **IMPOSSIBLE.** Szybsze sekwencje, mniej czasu na reakcję, dodatkowe warianty ataków, boss z 115% zdrowia i 4 punkty życia. W wersji DEMO ten poziom jest zablokowany (Dostępne w pełnej wersji).
 
-Po wygranej walce dostajesz ocenę od D do S+. Liczy się czas walki, liczba otrzymanych trafień, utracone życia, użyte ataki specjalne i sparowane pociski. Trudniejszy poziom dodaje do wyniku bonus, a łatwiejszy go odejmuje. Lepsza ocena daje więcej kryształów, od 10 za D do 60 za S+.
+Po wygranej walce dostajesz ocenę od D do S+. Liczy się czas walki, liczba otrzymanych trafień, użyte ataki specjalne i sparowane pociski. Trudniejszy poziom dodaje do wyniku bonus, a łatwiejszy go odejmuje. Za pierwsze pokonanie bossa dostajesz stałą nagrodę w kryształach. Lepsza ocena i wyższy poziom trudności dopłacają różnicę, ale tylko za poprawę wyniku.
 
-W **STATYSTYKI** znajdziesz podsumowanie, ranking czasów i historię walk. Ranking jest lokalny, czyli widzisz tylko swoje wyniki z tej przeglądarki. Pseudonim do rankingu ustawisz w **USTAWIENIA**.
+W **STATYSTYKI** znajdziesz podsumowanie, ranking czasów, historię walk i osiągnięcia. Ranking jest lokalny, czyli widzisz tylko swoje wyniki z tej przeglądarki. Pseudonim do rankingu ustawisz w **USTAWIENIA**.
 
 ## Ustawienia
 
@@ -83,7 +86,7 @@ Gra sama obniża rozdzielczość na słabszych urządzeniach. Jeśli mimo to si�
 Postęp, statystyki, ranking i ustawienia są zapisane **lokalnie w tej przeglądarce**. Nie przenoszą się same między urządzeniami ani między przeglądarkami.
 
 * Żeby przenieść postęp, wejdź w **USTAWIENIA**, zakładka Zapis. Użyj **Pobierz plik** albo **Kopiuj**, a na drugim urządzeniu **Wczytaj z pliku** albo **Wczytaj z pola**.
-* **Nowa gra** (w menu głównym albo w zakładce Zapis) usuwa pokonanych bossów, kryształy i ulepszenia. Statystyki, ranking i ustawienia zostają.
+* **Nowa gra** (w menu głównym albo w zakładce Zapis) usuwa pokonanych bossów, kryształy, ogniwa, zakupy w sklepie i rozwój. Statystyki, osiągnięcia, ranking i ustawienia zostają.
 * **Usuń wszystkie dane** kasuje wszystko i nie da się tego cofnąć.
 * Zapis należy do całej strony sebban-games.github.io, a nie tylko do tej gry. Wyczyszczenie danych witryny w przeglądarce kasuje więc zapisy wszystkich gier z tego adresu.
 * Gra nazywała się wcześniej NEON OVERDRIVE. Zapis zrobiony w tej samej przeglądarce pod starą nazwą jest przenoszony automatycznie przy pierwszym uruchomieniu pod nową. Jeśli mimo to nie widzisz swojego postępu, a masz plik z eksportem zapisu, wczytaj go w zakładce Zapis.
