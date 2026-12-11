@@ -4,7 +4,7 @@ To wersja demonstracyjna. Zawiera prolog oraz dwa pierwsze rozdziały kampanii, 
 
 Zręcznościowa gra typu boss rush. Każda walka to pojedynek z jednym bossem, który ma trzy formy, zapowiada swoje ataki i reaguje na to, jak grasz. Wcielasz się w technika nocnej zmiany, któremu awaria rdzenia OVERDRIVE zostawiła mechaniczną rękę i napęd w nodze. Maszyny w mieście zyskały świadomość, a ktoś musi je wyłączyć. Gra działa w przeglądarce na komputerze i na telefonie.
 
-**Otwórz grę** https://sebban-games.github.io/inhumachine/
+**Otwórz grę** https://sebban-games.github.io/inhumachine-demo/
 
 ## Start gry
 
